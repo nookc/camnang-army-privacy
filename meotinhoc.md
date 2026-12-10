@@ -24,6 +24,6 @@ Last updated: December 11, 2026
 
 - No account or sign-in.
 - No network access, no ads, no tracking or analytics.
-- Your bookmarked tips is stored only on your device. Deleting the app removes everything.
+- Your bookmarked tips are stored only on your device. Deleting the app removes everything.
 
 Contact: https://www.facebook.com/nookc01/
